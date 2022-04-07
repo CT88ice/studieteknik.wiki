@@ -15,3 +15,9 @@ ________________________________________________________________________________
 8. [Congratulations!](https://github.com/CT88ice/studieteknik/blob/main/Screenshot%20from%202022-04-04%2010-57-03.png)
 
 
+__________________________________________________________________________________
+
+[ToDoList of the Project](https://github.com/CT88ice/studieteknik/projects/1)
+[Planning of projects]()
+[Use Case]()
+[Wireframe, Mockup eller Prototype]()
