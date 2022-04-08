@@ -18,6 +18,6 @@ ________________________________________________________________________________
 __________________________________________________________________________________
 
 [ToDoList of the Project](https://github.com/CT88ice/studieteknik/projects/1)  
-[Planning of projects]()  
+[Planning of projects](https://github.com/CT88ice/studieteknik/wiki/Planning-of-projects)  
 [Use Case]()  
 [Wireframe, Mockup eller Prototype]()
